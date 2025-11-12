@@ -1,0 +1,1080 @@
+{
+  "Alpha Flight": {
+    "nombre_original": "Alpha Flight",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "Marvel",
+    "aliases": []
+  },
+  "American Vampire": {
+    "nombre_original": "American Vampire",
+    "nombre_latino": "Vampiro Americano",
+    "nombre_españa": "Vampiro Americano",
+    "editorial": ["DC", "Vertigo"],
+    "aliases": []
+  },
+  "Aquaman": {
+    "nombre_original": "Aquaman",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "DC",
+    "aliases": ["Arthur Curry", "Orin", "Rey de Atlantis"]
+  },
+  "Avengers": {
+    "nombre_original": "Avengers",
+    "nombre_latino": "Los Vengadores",
+    "nombre_españa": "Los Vengadores",
+    "editorial": "Marvel",
+    "aliases": []
+  },
+  "Ant-Man": {
+    "nombre_original": "Ant-Man",
+    "nombre_latino": "El Hombre Hormiga",
+    "nombre_españa": "El Hombre Hormiga",
+    "editorial": "Marvel",
+    "aliases": ["Scott Lang", "Hank Pym", "Eric O'Grady"]
+  },
+  "Apocalypse": {
+    "nombre_original": "Apocalypse",
+    "nombre_latino": "Apocalipsis",
+    "nombre_españa": "Apocalipsis",
+    "editorial": "Marvel",
+    "aliases": ["En Sabah Nur"]
+  },
+  "Ares": {
+    "nombre_original": "Ares",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "DC",
+    "aliases": ["Dios de la Guerra"]
+  },
+  "Angela": {
+    "nombre_original": "Angela",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "Dark Horse",
+    "aliases": ["Angela del Cielo", "Cazadora de Hellspawn"]
+  },
+  "Animal Man": {
+    "nombre_original": "Animal Man",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "DC",
+    "aliases": ["Buddy Baker"]
+  },
+  "Archangel": {
+    "nombre_original": "Archangel",
+    "nombre_latino": "Arcángel",
+    "nombre_españa": "Arcángel",
+    "editorial": "Marvel",
+    "aliases": ["Warren Worthington III", "Angel"]
+  },
+  "The Authority": {
+    "nombre_original": "The Authority",
+    "nombre_latino": "La Autoridad",
+    "nombre_españa": "La Autoridad",
+    "editorial": ["DC"],
+    "aliases": []
+  },
+  "Azrael": {
+    "nombre_original": "Azrael",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "DC",
+    "aliases": ["Jean-Paul Valley"]
+  },
+  "Batgirl": {
+    "nombre_original": "Batgirl",
+    "nombre_latino": "Batichica",
+    "nombre_españa": "Iguales",
+    "editorial": "DC",
+    "aliases": ["Barbara Gordon", "Cassandra Cain", "Stephanie Brown"]
+  },
+  "Batwoman": {
+    "nombre_original": "Batwoman",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "DC",
+    "aliases": ["Kate Kane"]
+  },
+  "Batman": {
+    "nombre_original": "Batman",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "DC",
+    "aliases": ["Bruce Wayne", "El Caballero Oscuro", "El Cruzado de la Capa"]
+  },
+  "Beast": {
+    "nombre_original": "Beast",
+    "nombre_latino": "Bestia",
+    "nombre_españa": "Bestia",
+    "editorial": "Marvel",
+    "aliases": ["Hank McCoy", "Henry McCoy"]
+  },
+  "Black Panther": {
+    "nombre_original": "Black Panther",
+    "nombre_latino": "Pantera Negra",
+    "nombre_españa": "Pantera Negra",
+    "editorial": "Marvel",
+    "aliases": ["T'Challa"]
+  },
+  "Black Widow": {
+    "nombre_original": "Black Widow",
+    "nombre_latino": "Viuda Negra",
+    "nombre_españa": "Viuda Negra",
+    "editorial": "Marvel",
+    "aliases": ["Natasha Romanoff", "Natasha Romanova"]
+  },
+  "Blade": {
+    "nombre_original": "Blade",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "Marvel",
+    "aliases": ["Eric Brooks", "Cazador de Vampiros"]
+  },
+  "Blue Beetle": {
+    "nombre_original": "Blue Beetle",
+    "nombre_latino": "Escarabajo Azul",
+    "nombre_españa": "Escarabajo Azul",
+    "editorial": "DC",
+    "aliases": ["Jaime Reyes", "Ted Kord", "Dan Garrett"]
+  },
+  "Birds of Prey": {
+    "nombre_original": "Birds of Prey",
+    "nombre_latino": "Aves de Presa",
+    "nombre_españa": "Aves de Presa",
+    "editorial": "DC",
+    "aliases": []
+  },
+  "Booster Gold": {
+    "nombre_original": "Booster Gold",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "DC",
+    "aliases": ["Michael Jon Carter"]
+  },
+  "Atom": {
+    "nombre_original": "Atom",
+    "nombre_latino": "El Átomo",
+    "nombre_españa": "El Átomo",
+    "editorial": "DC",
+    "aliases": ["Ray Palmer", "Ryan Choi"]
+  },
+  "Cable": {
+    "nombre_original": "Cable",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "Marvel",
+    "aliases": ["Nathan Summers"]
+  },
+  "Captain America": {
+    "nombre_original": "Captain America",
+    "nombre_latino": "Capitán América",
+    "nombre_españa": "Capitán América",
+    "editorial": "Marvel",
+    "aliases": ["Steve Rogers", "Sam Wilson"]
+  },
+  "Captain Marvel": {
+    "nombre_original": "Captain Marvel",
+    "nombre_latino": "Capitana Marvel",
+    "nombre_españa": "Capitana Marvel",
+    "editorial": "Marvel",
+    "aliases": ["Carol Danvers"]
+  },
+  "Catwoman": {
+    "nombre_original": "Catwoman",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "DC",
+    "aliases": ["Selina Kyle", "Gata"]
+  },
+  "Conan": {
+    "nombre_original": "Conan",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "Dark Horse",
+    "aliases": ["Conan el Bárbaro"]
+  },
+  "Cyclops": {
+    "nombre_original": "Cyclops",
+    "nombre_latino": "Cíclope",
+    "nombre_españa": "Cíclope",
+    "editorial": "Marvel",
+    "aliases": ["Scott Summers"]
+  },
+  "Constantine": {
+    "nombre_original": "Constantine",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": ["DC", "Vertigo"],
+    "aliases": ["John Constantine", "Hellblazer"]
+  },
+  "Cyborg": {
+    "nombre_original": "Cyborg",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "DC",
+    "aliases": ["Victor Stone"]
+  },
+  "Elektra": {
+    "nombre_original": "Elektra",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "Marvel",
+    "aliases": ["Elektra Natchios"]
+  },
+  "Emma Frost": {
+    "nombre_original": "Emma Frost",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "Marvel",
+    "aliases": ["La Reina Blanca"]
+  },
+  "Excalibur": {
+    "nombre_original": "Excalibur",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "Marvel",
+    "aliases": []
+  },
+  "Fables": {
+    "nombre_original": "Fables",
+    "nombre_latino": "Fábulas",
+    "nombre_españa": "Fábulas",
+    "editorial": ["DC", "Vertigo"],
+    "aliases": []
+  },
+  "Fantastic Four": {
+    "nombre_original": "Fantastic Four",
+    "nombre_latino": "Los Cuatro Fantásticos",
+    "nombre_españa": "Los 4 Fantásticos",
+    "editorial": "Marvel",
+    "aliases": []
+  },
+  "Abe Sapien": {
+    "nombre_original": "Abe Sapien",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "Dark Horse",
+    "aliases": ["Abraham Sapien", "Langdon Everett Caul"]
+  },
+  "Daredevil": {
+    "nombre_original": "Daredevil",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "Marvel",
+    "aliases": ["Matt Murdock", "El Hombre sin Miedo"]
+  },
+  "Darkseid": {
+    "nombre_original": "Darkseid",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "DC",
+    "aliases": ["Uxas"]
+  },
+  "Deathstroke": {
+    "nombre_original": "Deathstroke",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "DC",
+    "aliases": ["Slade Wilson"]
+  },
+  "The Defenders": {
+    "nombre_original": "The Defenders",
+    "nombre_latino": "Los Defensores",
+    "nombre_españa": "Los Defensores",
+    "editorial": "Marvel",
+    "aliases": []
+  },
+  "Deadpool": {
+    "nombre_original": "Deadpool",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "Marvel",
+    "aliases": ["Wade Wilson", "Mercenario Bocazas"]
+  },
+  "Doctor Strange": {
+    "nombre_original": "Doctor Strange",
+    "nombre_latino": "Doctor Extraño",
+    "nombre_españa": "Doctor Extraño",
+    "editorial": "Marvel",
+    "aliases": ["Stephen Strange", "Hechicero Supremo"]
+  },
+  "Domino": {
+    "nombre_original": "Domino",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "Marvel",
+    "aliases": ["Neena Thurman"]
+  },
+  "Doom Patrol": {
+    "nombre_original": "Doom Patrol",
+    "nombre_latino": "Patrulla Condenada",
+    "nombre_españa": "Patrulla Condenada",
+    "editorial": "DC",
+    "aliases": []
+  },
+  "Nightwing": {
+    "nombre_original": "Nightwing",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "DC",
+    "aliases": ["Dick Grayson", "El Primer Robin"]
+  },
+  "Nova": {
+    "nombre_original": "Nova",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "Marvel",
+    "aliases": ["Richard Rider", "Sam Alexander"]
+  },
+  "Nick Fury": {
+    "nombre_original": "Nick Fury",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "Marvel",
+    "aliases": ["Nicholas Fury"]
+  },
+  "Nightcrawler": {
+    "nombre_original": "Nightcrawler",
+    "nombre_latino": "Nocturno",
+    "nombre_españa": "Rondador Nocturno",
+    "editorial": "Marvel",
+    "aliases": ["Kurt Wagner"]
+  },
+  "Old Man Logan": {
+    "nombre_original": "Old Man Logan",
+    "nombre_latino": "Viejo Logan",
+    "nombre_españa": "Viejo Logan",
+    "editorial": "Marvel",
+    "aliases": ["Logan"]
+  },
+  "Orion": {
+    "nombre_original": "Orion",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "DC",
+    "aliases": []
+  },
+  "Flash": {
+    "nombre_original": "Flash",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "DC",
+    "aliases": ["Barry Allen", "Wally West", "Jay Garrick"]
+  },
+  "Gambit": {
+    "nombre_original": "Gambit",
+    "nombre_latino": "Gambito",
+    "nombre_españa": "Gambito",
+    "editorial": "Marvel",
+    "aliases": ["Remy LeBeau"]
+  },
+  "Generation X": {
+    "nombre_original": "Generation X",
+    "nombre_latino": "Generación X",
+    "nombre_españa": "Generación X",
+    "editorial": "Marvel",
+    "aliases": []
+  },
+  "Ghost Rider": {
+    "nombre_original": "Ghost Rider",
+    "nombre_latino": "El Motorista Fantasma",
+    "nombre_españa": "Motorista Fantasma",
+    "editorial": "Marvel",
+    "aliases": ["Johnny Blaze", "Danny Ketch"]
+  },
+  "Green Arrow": {
+    "nombre_original": "Green Arrow",
+    "nombre_latino": "Flecha Verde",
+    "nombre_españa": "Flecha Verde",
+    "editorial": "DC",
+    "aliases": ["Oliver Queen"]
+  },
+  "Guardians of the Galaxy": {
+    "nombre_original": "Guardians of the Galaxy",
+    "nombre_latino": "Guardianes de la Galaxia",
+    "nombre_españa": "Guardianes de la Galaxia",
+    "editorial": "Marvel",
+    "aliases": []
+  },
+  "Green Lantern": {
+    "nombre_original": "Green Lantern",
+    "nombre_latino": "Linterna Verde",
+    "nombre_españa": "Linterna Verde",
+    "editorial": "DC",
+    "aliases": ["Hal Jordan", "John Stewart", "Guy Gardner", "Kyle Rayner"]
+  },
+  "Harley Quinn": {
+    "nombre_original": "Harley Quinn",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "DC",
+    "aliases": ["Harleen Quinzel"]
+  },
+  "Hawkeye": {
+    "nombre_original": "Hawkeye",
+    "nombre_latino": "Ojo de Halcón",
+    "nombre_españa": "Ojo de Halcón",
+    "editorial": "Marvel",
+    "aliases": ["Clint Barton", "Kate Bishop"]
+  },
+  "Hellboy": {
+    "nombre_original": "Hellboy",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "Dark Horse",
+    "aliases": ["Anung Un Rama"]
+  },
+  "Hulk": {
+    "nombre_original": "Hulk",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "Marvel",
+    "aliases": ["Bruce Banner", "El Increíble Hulk"]
+  },
+  "Human Target": {
+    "nombre_original": "Human Target",
+    "nombre_latino": "Objetivo Humano",
+    "nombre_españa": "Objetivo Humano",
+    "editorial": ["DC", "Vertigo"],
+    "aliases": ["Christopher Chance"]
+  },
+  "Huntress": {
+    "nombre_original": "Huntress",
+    "nombre_latino": "Cazadora",
+    "nombre_españa": "Cazadora",
+    "editorial": "DC",
+    "aliases": ["Helena Bertinelli"]
+  },
+  "Ozymandias": {
+    "nombre_original": "Ozymandias",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "DC",
+    "aliases": ["Adrian Veidt"]
+  },
+  "Penguin": {
+    "nombre_original": "Penguin",
+    "nombre_latino": "Pingüino",
+    "nombre_españa": "Pingüino",
+    "editorial": "DC",
+    "aliases": ["Oswald Cobblepot"]
+  },
+  "Plastic Man": {
+    "nombre_original": "Plastic Man",
+    "nombre_latino": "Hombre de Plástico",
+    "nombre_españa": "Hombre de Plástico",
+    "editorial": "DC",
+    "aliases": ["Eel O'Brian"]
+  },
+  "Poison Ivy": {
+    "nombre_original": "Poison Ivy",
+    "nombre_latino": "Hiedra Venenosa",
+    "nombre_españa": "Hiedra Venenosa",
+    "editorial": "DC",
+    "aliases": ["Pamela Isley"]
+  },
+  "Iron Fist": {
+    "nombre_original": "Iron Fist",
+    "nombre_latino": "Puño de Hierro",
+    "nombre_españa": "Puño de Hierro",
+    "editorial": "Marvel",
+    "aliases": ["Danny Rand"]
+  },
+  "Kamandi": {
+    "nombre_original": "Kamandi",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "DC",
+    "aliases": []
+  },
+  "Iron Man": {
+    "nombre_original": "Iron Man",
+    "nombre_latino": "Hombre de Hierro",
+    "nombre_españa": "Iron Man",
+    "editorial": "Marvel",
+    "aliases": ["Tony Stark"]
+  },
+  "Ironheart": {
+    "nombre_original": "Ironheart",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "Marvel",
+    "aliases": ["Riri Williams"]
+  },
+  "Jessica Jones": {
+    "nombre_original": "Jessica Jones",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "Marvel",
+    "aliases": ["Jessica Campbell"]
+  },
+  "Joker": {
+    "nombre_original": "Joker",
+    "nombre_latino": "Guasón",
+    "nombre_españa": "Joker",
+    "editorial": "DC",
+    "aliases": ["El Príncipe Payaso del Crimen"]
+  },
+  "Jonah Hex": {
+    "nombre_original": "Jonah Hex",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": ["DC", "Vertigo"],
+    "aliases": []
+  },
+  "Judge Dredd": {
+    "nombre_original": "Judge Dredd",
+    "nombre_latino": "Juez Dredd",
+    "nombre_españa": "Juez Dredd",
+    "editorial": "Dark Horse",
+    "aliases": ["Joseph Dredd"]
+  },
+  "Justice League": {
+    "nombre_original": "Justice League",
+    "nombre_latino": "Liga de la Justicia",
+    "nombre_españa": "Liga de la Justicia",
+    "editorial": "DC",
+    "aliases": []
+  },
+  "Justice League Dark": {
+    "nombre_original": "Justice League Dark",
+    "nombre_latino": "Liga de la Justicia Oscura",
+    "nombre_españa": "Liga de la Justicia Oscura",
+    "editorial": "DC",
+    "aliases": []
+  },
+  "Psylocke": {
+    "nombre_original": "Psylocke",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "Marvel",
+    "aliases": ["Betsy Braddock"]
+  },
+  "Punisher": {
+    "nombre_original": "Punisher",
+    "nombre_latino": "El Castigador",
+    "nombre_españa": "El Castigador",
+    "editorial": "Marvel",
+    "aliases": ["Frank Castle"]
+  },
+  "Preacher": {
+    "nombre_original": "Preacher",
+    "nombre_latino": "Predicador",
+    "nombre_españa": "Predicador",
+    "editorial": ["DC", "Vertigo"],
+    "aliases": ["Jesse Custer"]
+  },
+  "Professor X": {
+    "nombre_original": "Professor X",
+    "nombre_latino": "Profesor X",
+    "nombre_españa": "Profesor X",
+    "editorial": "Marvel",
+    "aliases": ["Charles Xavier"]
+  },
+  "The Question": {
+    "nombre_original": "The Question",
+    "nombre_latino": "La Pregunta",
+    "nombre_españa": "La Pregunta",
+    "editorial": "DC",
+    "aliases": ["Vic Sage", "Renee Montoya"]
+  },
+  "Quicksilver": {
+    "nombre_original": "Quicksilver",
+    "nombre_latino": "Mercurio",
+    "nombre_españa": "Mercurio",
+    "editorial": "Marvel",
+    "aliases": ["Pietro Maximoff"]
+  },
+  "Lobo": {
+    "nombre_original": "Lobo",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "DC",
+    "aliases": []
+  },
+  "Loki": {
+    "nombre_original": "Loki",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "Marvel",
+    "aliases": ["Dios del Engaño"]
+  },
+  "Lucifer": {
+    "nombre_original": "Lucifer",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": ["DC", "Vertigo"],
+    "aliases": ["Lucifer Morningstar"]
+  },
+  "Luke Cage": {
+    "nombre_original": "Luke Cage",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "Marvel",
+    "aliases": ["Carl Lucas", "Power Man"]
+  },
+  "Magneto": {
+    "nombre_original": "Magneto",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "Marvel",
+    "aliases": ["Erik Lehnsherr", "Max Eisenhardt"]
+  },
+  "The Maxx": {
+    "nombre_original": "The Maxx",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "Dark Horse",
+    "aliases": []
+  },
+  "Martian Manhunter": {
+    "nombre_original": "Martian Manhunter",
+    "nombre_latino": "Detective Marciano",
+    "nombre_españa": "Detective Marciano",
+    "editorial": "DC",
+    "aliases": ["J'onn J'onzz", "John Jones"]
+  },
+  "Moon Knight": {
+    "nombre_original": "Moon Knight",
+    "nombre_latino": "Caballero Luna",
+    "nombre_españa": "Caballero Luna",
+    "editorial": "Marvel",
+    "aliases": ["Marc Spector"]
+  },
+  "Morbius": {
+    "nombre_original": "Morbius",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "Marvel",
+    "aliases": ["Michael Morbius", "El Vampiro Viviente"]
+  },
+  "Ms. Marvel": {
+    "nombre_original": "Ms. Marvel",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "Marvel",
+    "aliases": ["Kamala Khan", "Carol Danvers"]
+  },
+  "Namor": {
+    "nombre_original": "Namor",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "Marvel",
+    "aliases": ["Namor McKenzie", "El Príncipe Submarino"]
+  },
+  "New Mutants": {
+    "nombre_original": "New Mutants",
+    "nombre_latino": "Los Nuevos Mutantes",
+    "nombre_españa": "Los Nuevos Mutantes",
+    "editorial": "Marvel",
+    "aliases": []
+  },
+  "Ra's al Ghul": {
+    "nombre_original": "Ra's al Ghul",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "DC",
+    "aliases": ["La Cabeza del Demonio"]
+  },
+  "Raven": {
+    "nombre_original": "Raven",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "DC",
+    "aliases": ["Rachel Roth"]
+  },
+  "Rorschach": {
+    "nombre_original": "Rorschach",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "DC",
+    "aliases": ["Walter Kovacs"]
+  },
+  "Robin": {
+    "nombre_original": "Robin",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "DC",
+    "aliases": ["Damian Wayne", "Jason Todd", "Tim Drake", "Dick Grayson", "Stephanie Brown"]
+  },
+  "Red Sonja": {
+    "nombre_original": "Red Sonja",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "Dark Horse",
+    "aliases": ["Sonja la Roja"]
+  },
+  "Runaways": {
+    "nombre_original": "Runaways",
+    "nombre_latino": "Los Fugitivos",
+    "nombre_españa": "Los Fugitivos",
+    "editorial": "Marvel",
+    "aliases": []
+  },
+  "Riddler": {
+    "nombre_original": "Riddler",
+    "nombre_latino": "Acertijo",
+    "nombre_españa": "Enigma",
+    "editorial": "DC",
+    "aliases": ["Edward Nygma"]
+  },
+  "Red Hood": {
+    "nombre_original": "Red Hood",
+    "nombre_latino": "Capucha Roja",
+    "nombre_españa": "Capucha Roja",
+    "editorial": "DC",
+    "aliases": ["Jason Todd"]
+  },
+  "Rogue": {
+    "nombre_original": "Rogue",
+    "nombre_latino": "Titania",
+    "nombre_españa": "Pícara",
+    "editorial": "Marvel",
+    "aliases": ["Anna Marie"]
+  },
+  "Sabretooth": {
+    "nombre_original": "Sabretooth",
+    "nombre_latino": "Dientes de Sable",
+    "nombre_españa": "Dientes de Sable",
+    "editorial": "Marvel",
+    "aliases": ["Victor Creed"]
+  },
+  "Saga": {
+    "nombre_original": "Saga",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "Dark Horse",
+    "aliases": []
+  },
+  "Sandman": {
+    "nombre_original": "Sandman",
+    "nombre_latino": "El Hombre de Arena",
+    "nombre_españa": "El Hombre de Arena",
+    "editorial": ["DC", "Vertigo"],
+    "aliases": ["Morpheus", "Sueño"]
+  },
+  "Silver Surfer": {
+    "nombre_original": "Silver Surfer",
+    "nombre_latino": "El Surfista Plateado",
+    "nombre_españa": "Estela Plateada",
+    "editorial": "Marvel",
+    "aliases": ["Norrin Radd"]
+  },
+  "She-Hulk": {
+    "nombre_original": "She-Hulk",
+    "nombre_latino": "Hulka",
+    "nombre_españa": "Hulka",
+    "editorial": "Marvel",
+    "aliases": ["Jennifer Walters"]
+  },
+  "Silk": {
+    "nombre_original": "Silk",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "Marvel",
+    "aliases": ["Cindy Moon"]
+  },
+  "Sin City": {
+    "nombre_original": "Sin City",
+    "nombre_latino": "Ciudad del Pecado",
+    "nombre_españa": "Ciudad del Pecado",
+    "editorial": "Dark Horse",
+    "aliases": []
+  },
+  "Shazam": {
+    "nombre_original": "Shazam",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "DC",
+    "aliases": ["Billy Batson", "Captain Marvel"]
+  },
+  "Spawn": {
+    "nombre_original": "Spawn",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "Dark Horse",
+    "aliases": ["Al Simmons"]
+  },
+  "Spider-Gwen": {
+    "nombre_original": "Spider-Gwen",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "Marvel",
+    "aliases": ["Gwen Stacy", "Ghost-Spider"]
+  },
+  "Starfire": {
+    "nombre_original": "Starfire",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "DC",
+    "aliases": ["Koriand'r", "Kory Anders"]
+  },
+  "Superman": {
+    "nombre_original": "Superman",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "DC",
+    "aliases": ["Clark Kent", "Kal-El"]
+  },
+  "Supergirl": {
+    "nombre_original": "Supergirl",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "DC",
+    "aliases": ["Kara Zor-El"]
+  },
+  "Spider-Man": {
+    "nombre_original": "Spider-Man",
+    "nombre_latino": "El Hombre Araña",
+    "nombre_españa": "Spiderman",
+    "editorial": "Marvel",
+    "aliases": ["Peter Parker", "Miles Morales", "Ben Reilly"]
+  },
+  "Scarlet Witch": {
+    "nombre_original": "Scarlet Witch",
+    "nombre_latino": "La Bruja Escarlata",
+    "nombre_españa": "La Bruja Escarlata",
+    "editorial": "Marvel",
+    "aliases": ["Wanda Maximoff"]
+  },
+  "Secret Six": {
+    "nombre_original": "Secret Six",
+    "nombre_latino": "Los Seis Secretos",
+    "nombre_españa": "Los Seis Secretos",
+    "editorial": "DC",
+    "aliases": []
+  },
+  "Sentry": {
+    "nombre_original": "Sentry",
+    "nombre_latino": "El Centinela",
+    "nombre_españa": "El Centinela",
+    "editorial": "Marvel",
+    "aliases": ["Robert Reynolds"]
+  },
+  "Star-Lord": {
+    "nombre_original": "Star-Lord",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "Marvel",
+    "aliases": ["Peter Quill"]
+  },
+  "Storm": {
+    "nombre_original": "Storm",
+    "nombre_latino": "Tormenta",
+    "nombre_españa": "Tormenta",
+    "editorial": "Marvel",
+    "aliases": ["Ororo Munroe"]
+  },
+  "Suicide Squad": {
+    "nombre_original": "Suicide Squad",
+    "nombre_latino": "Escuadrón Suicida",
+    "nombre_españa": "Escuadrón Suicida",
+    "editorial": "DC",
+    "aliases": []
+  },
+  "Thor": {
+    "nombre_original": "Thor",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "Marvel",
+    "aliases": ["Odinson", "Donald Blake", "Jane Foster"]
+  },
+  "Two-Face": {
+    "nombre_original": "Two-Face",
+    "nombre_latino": "Dos Caras",
+    "nombre_españa": "Dos Caras",
+    "editorial": "DC",
+    "aliases": ["Harvey Dent"]
+  },
+  "Venom": {
+    "nombre_original": "Venom",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "Marvel",
+    "aliases": ["Eddie Brock", "Flash Thompson"]
+  },
+  "Vision": {
+    "nombre_original": "Vision",
+    "nombre_latino": "La Visión",
+    "nombre_españa": "La Visión",
+    "editorial": "Marvel",
+    "aliases": []
+  },
+  "Watchmen": {
+    "nombre_original": "Watchmen",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "DC",
+    "aliases": []
+  },
+  "The Walking Dead": {
+    "nombre_original": "The Walking Dead",
+    "nombre_latino": "Los Muertos Vivientes",
+    "nombre_españa": "Los Muertos Vivientes",
+    "editorial": "Dark Horse",
+    "aliases": []
+  },
+  "Wasp": {
+    "nombre_original": "Wasp",
+    "nombre_latino": "La Avispa",
+    "nombre_españa": "La Avispa",
+    "editorial": "Marvel",
+    "aliases": ["Janet van Dyne", "Hope van Dyne"]
+  },
+  "Wildcat": {
+    "nombre_original": "Wildcat",
+    "nombre_latino": "Gato Salvaje",
+    "nombre_españa": "Gato Salvaje",
+    "editorial": "DC",
+    "aliases": ["Ted Grant"]
+  },
+  "Winter Soldier": {
+    "nombre_original": "Winter Soldier",
+    "nombre_latino": "Soldado de Invierno",
+    "nombre_españa": "Soldado de Invierno",
+    "editorial": "Marvel",
+    "aliases": ["Bucky Barnes"]
+  },
+  "Wolverine": {
+    "nombre_original": "Wolverine",
+    "nombre_latino": "Lobezno",
+    "nombre_españa": "Lobezno",
+    "editorial": "Marvel",
+    "aliases": ["Logan", "James Howlett"]
+  },
+  "Wonder Woman": {
+    "nombre_original": "Wonder Woman",
+    "nombre_latino": "La Mujer Maravilla",
+    "nombre_españa": "Iguales",
+    "editorial": "DC",
+    "aliases": ["Diana Prince"]
+  },
+  "War Machine": {
+    "nombre_original": "War Machine",
+    "nombre_latino": "Máquina de Guerra",
+    "nombre_españa": "Máquina de Guerra",
+    "editorial": "Marvel",
+    "aliases": ["James Rhodes"]
+  },
+  "Swamp Thing": {
+    "nombre_original": "Swamp Thing",
+    "nombre_latino": "La Cosa del Pantano",
+    "nombre_españa": "La Cosa del Pantano",
+    "editorial": ["DC", "Vertigo"],
+    "aliases": ["Alec Holland"]
+  },
+  "Teen Titans": {
+    "nombre_original": "Teen Titans",
+    "nombre_latino": "Jóvenes Titanes",
+    "nombre_españa": "Jóvenes Titanes",
+    "editorial": "DC",
+    "aliases": []
+  },
+  "Thanos": {
+    "nombre_original": "Thanos",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "Marvel",
+    "aliases": ["El Titán Loco"]
+  },
+  "The Spectre": {
+    "nombre_original": "The Spectre",
+    "nombre_latino": "El Espectro",
+    "nombre_españa": "El Espectro",
+    "editorial": "DC",
+    "aliases": ["Jim Corrigan"]
+  },
+  "Titans": {
+    "nombre_original": "Titans",
+    "nombre_latino": "Titanes",
+    "nombre_españa": "Titanes",
+    "editorial": "DC",
+    "aliases": []
+  },
+  "Transmetropolitan": {
+    "nombre_original": "Transmetropolitan",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": ["DC", "Vertigo"],
+    "aliases": ["Spider Jerusalem"]
+  },
+  "The Ultimates": {
+    "nombre_original": "The Ultimates",
+    "nombre_latino": "Los Ultimates",
+    "nombre_españa": "Los Ultimates",
+    "editorial": "Marvel",
+    "aliases": []
+  },
+  "V for Vendetta": {
+    "nombre_original": "V for Vendetta",
+    "nombre_latino": "V de Vendetta",
+    "nombre_españa": "V de Vendetta",
+    "editorial": ["DC", "Vertigo"],
+    "aliases": []
+  },
+  "Valkyrie": {
+    "nombre_original": "Valkyrie",
+    "nombre_latino": "Valquiria",
+    "nombre_españa": "Valquiria",
+    "editorial": "Marvel",
+    "aliases": ["Brunnhilde"]
+  },
+  "X-23": {
+    "nombre_original": "X-23",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "Marvel",
+    "aliases": ["Laura Kinney"]
+  },
+  "X-Men": {
+    "nombre_original": "X-Men",
+    "nombre_latino": "Patrulla-X",
+    "nombre_españa": "Patrulla-X",
+    "editorial": "Marvel",
+    "aliases": []
+  },
+  "X-Factor": {
+    "nombre_original": "X-Factor",
+    "nombre_latino": "Factor-X",
+    "nombre_españa": "Factor-X",
+    "editorial": "Marvel",
+    "aliases": []
+  },
+  "X-Force": {
+    "nombre_original": "X-Force",
+    "nombre_latino": "Fuerza-X",
+    "nombre_españa": "Fuerza-X",
+    "editorial": "Marvel",
+    "aliases": []
+  },
+  "Y: The Last Man": {
+    "nombre_original": "Y: The Last Man",
+    "nombre_latino": "Y: El Último Hombre",
+    "nombre_españa": "Y: El Último Hombre",
+    "editorial": ["DC", "Vertigo"],
+    "aliases": []
+  },
+  "Young Avengers": {
+    "nombre_original": "Young Avengers",
+    "nombre_latino": "Jóvenes Vengadores",
+    "nombre_españa": "Jóvenes Vengadores",
+    "editorial": "Marvel",
+    "aliases": []
+  },
+  "Young Justice": {
+    "nombre_original": "Young Justice",
+    "nombre_latino": "Justicia Joven",
+    "nombre_españa": "Justicia Joven",
+    "editorial": "DC",
+    "aliases": []
+  },
+  "Zatanna": {
+    "nombre_original": "Zatanna",
+    "nombre_latino": "Iguales",
+    "nombre_españa": "Iguales",
+    "editorial": "DC",
+    "aliases": ["Zatanna Zatara"]
+  }
+}
